@@ -1,6 +1,6 @@
 # SnakePrairie - A Minecraft mod made using MCreator
 
-### Version History
+### Platform Versions
 
 This mod was originally on Minecraft version 1.20.1;
 This mod is currently on Minecraft version 1.20.1
